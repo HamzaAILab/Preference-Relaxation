@@ -1,0 +1,1 @@
+{"python.defaultInterpreterPath":"${workspaceFolder}/.venv","python.terminal.activateEnvironment":false,"python.testing.unittestEnabled":true,"python.testing.unittestArgs":["-v","-s",".","-p","test_*.py"]}

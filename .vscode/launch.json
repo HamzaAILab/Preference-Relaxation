@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"name":"PR dashboard","type":"debugpy","request":"launch","program":"${workspaceFolder}/dashboard.py"},{"name":"PR pipeline tests","type":"debugpy","request":"launch","program":"${workspaceFolder}/test_pipeline.py"}]}
