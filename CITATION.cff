@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this research implementation."
+title: "Preference Relaxation for Markov logic networks"
+authors:
+  - family-names: Ibrahim
+    given-names: Mohamed-Hamza
+repository-code: "https://github.com/HamzaAILab/Preference-Relaxation"
+preferred-citation:
+  type: conference-paper
+  title: "Exploiting Determinism to Scale Relational Inference"
+  authors:
+    - family-names: Ibrahim
+      given-names: Mohamed-Hamza
+    - family-names: Pal
+      given-names: Christopher
+    - family-names: Pesant
+      given-names: Gilles
+  conference:
+    name: "Twenty-Ninth AAAI Conference on Artificial Intelligence"
+  year: 2015
+  start: 1756
+  end: 1762
+  url: "https://ojs.aaai.org/index.php/AAAI/article/view/9800"

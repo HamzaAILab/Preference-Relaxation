@@ -1,0 +1,12 @@
+seed: 42
+thresholds: [0.001, 0.01]
+samples: 10000
+demo_samples: 800
+shared_budget: false
+training: {iterations: 40, ridge: 0.1, tolerance: 1.e-7}
+bp: {repeat: 3, tolerance: 1.e-8, cap: 200}
+native: {learnwts: learnwts, infer: infer, timeout: 86400}
+datasets:
+  Yeast: {queries: [Interaction, Function], folds: 4, templates: 8, hard: [2, 3], step: 50, max: 1000, table: 200}
+  UW-CSE: {queries: [AdvisedBy], folds: 5, templates: 72, hard: [7, 28], step: 50, max: 400, table: 150}
+  Cora: {queries: [SameBib, SameTitle, SameAuthor, SameVenue], folds: 5, templates: 32, hard: [4, 8], step: 50, max: 500, table: 200}
